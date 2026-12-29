@@ -1,0 +1,17 @@
+{
+  "name": "Tin Trí Đức",
+  "short_name": "Tin Trí Đức",
+  "description": "App Tin học dành cho giáo viên và học sinh Trường TH, THCS & THPT Trí Đức",
+  "lang": "vi",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e4a86",
+  "theme_color": "#0e4a86",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

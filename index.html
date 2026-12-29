@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tin Trí Đức</title>
+<meta name="description" content="App Tin học dành cho giáo viên và học sinh Trường TH, THCS &amp; THPT Trí Đức">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e4a86">
+<!-- Ba dòng dưới giúp iPhone mở toàn màn hình, đúng tên và đúng icon -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tin Trí Đức">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app"><p class="cho">Đang mở app…</p></div>
+<div id="hop"></div>
+<div id="tin" role="status" aria-live="polite"></div>
+<noscript><p class="cho">Trình duyệt đang tắt JavaScript nên app chưa chạy được.</p></noscript>
+<script>
+// Có lỗi thì luôn hiện thông báo, không để màn hình trắng
+window.addEventListener('error', function (e) {
+  if (e.target && e.target !== window && e.target.tagName !== 'SCRIPT') return;
+  var a = document.getElementById('app'), p = document.createElement('div');
+  p.className = 'loi-lon';
+  p.textContent = 'App gặp lỗi: ' + (e.message || 'không tải được một file của app') + '. Hãy tải lại trang; nếu vẫn lỗi, chụp màn hình này gửi thầy Hưng.';
+  if (!document.querySelector('.loi-lon')) a.prepend(p);
+}, true);
+</script>
+<script src="config.js"></script>
+<script src="qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
